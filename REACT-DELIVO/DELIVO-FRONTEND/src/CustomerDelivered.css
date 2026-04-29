@@ -1,0 +1,47 @@
+.success-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f4f6f9;
+}
+
+.success-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.icon {
+  background: #4CAF50;
+  color: white;
+  font-size: 24px;
+  padding: 12px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+h2 {
+  margin: 15px 0;
+}
+
+.info-box {
+  background: #f9f9f9;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+button {
+  background: #ffb100;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+}

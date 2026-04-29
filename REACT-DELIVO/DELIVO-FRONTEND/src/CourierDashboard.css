@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+.page {
+  background: #eef1f4;
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+/* MAIN CONTAINER (CENTER BOX) */
+.dashboard {
+  width: 95%;
+  max-width: 1000px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: flex-start; /* only logo */
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #ffb100;
+}
+
+/* TITLE */
+.title {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+/* LIST */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ROW (CARD STYLE) */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 18px 22px;
+  border-radius: 15px;
+  transition: 0.25s;
+}
+
+.row:hover {
+  transform: translateY(-3px);
+  background: #f1f3f5;
+}
+
+/* LEFT SIDE */
+.left {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+/* TYPE BADGE */
+.badge {
+  background: #fff3cd;
+  color: #ff9800;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ROUTE */
+.route {
+  font-size: 15px;
+}
+
+.arrow {
+  margin: 0 8px;
+  color: #777;
+}
+
+/* LIGHT TEXT */
+.light {
+  color: #777;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* RIGHT SIDE */
+.right {
+  text-align: right;
+}
+
+/* PRICE */
+.price {
+  color: green;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+/* BUTTON */
+.btn {
+  padding: 8px 22px;
+  background: #ffb100;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #e69c00;
+}
+
+/* EMPTY TEXT */
+.empty {
+  text-align: center;
+  color: #777;
+}

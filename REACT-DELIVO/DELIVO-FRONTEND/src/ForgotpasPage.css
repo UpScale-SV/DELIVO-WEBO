@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.forgot-wrapper {
+  display: flex;
+  width: 900px;
+  max-width: 95%;
+  height: 600px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* LEFT */
+.forgot-form-container {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo-header {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.logo-header span {
+  color: #ffb100;
+}
+
+.forgot-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.forgot-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.forgot-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.input-group input:focus {
+  border-color: #ffb100;
+  outline: none;
+}
+
+.reset-btn {
+  background-color: #ffb100;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #e6a000;
+}
+
+.message-text {
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: red;
+}
+
+.back-text {
+  margin-top: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #555;
+}
+
+.back-text:hover {
+  color: #ffb100;
+}
+
+/* RIGHT */
+.image-column {
+  flex: 1.2;
+  overflow: hidden;
+}
+
+.background-image-container {
+  width: 100%;
+  height: 100%;
+  background-image: url("../src/assets/Login.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

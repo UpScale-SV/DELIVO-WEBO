@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.register-wrapper {
+  display: flex;
+  width: 900px;
+  max-width: 95%;
+  height: 560px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+.register-form {
+  width: 45%;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.logo span {
+  color: #ffb100;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.subtitle a {
+  color: #ffb100;
+  text-decoration: none;
+}
+
+.role-select {
+  margin-bottom: 12px;
+}
+
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 6px;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.radio-item label {
+  font-size: 13px;
+  white-space: nowrap; /* important fix */
+}
+
+label {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ffb100;
+  border: none;
+  color: white;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.msg {
+  color: red;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.image-box {
+  width: 55%;
+  background-image: url("../src/assets/Register.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+@media (max-width: 768px) {
+  .register-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .image-box {
+    display: none;
+  }
+}
