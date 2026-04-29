@@ -11,6 +11,7 @@ import Shipment from "./Shipment";
 import CompleteDelivery from './CompleteDelivery';
 import ForgotpasPage from './ForgotpasPage';
 import ProfilePage from "./ProfilePage";
+import DeliveryHistory from "./DeliveryHistory";
 import ContactPage from "./ContactPage";
 
 
@@ -35,6 +36,7 @@ function App() {
         <Route path="/shipment" element={<Shipment />} />
         <Route path="/complete" element={<CompleteDelivery />} />
         <Route path="/profile" element={<ProfilePage />} />
+        <Route path="/profile/history" element={<DeliveryHistory />} />
         <Route path="/contact" element={<ContactPage />} />
      
         {/* REDIRECT */}

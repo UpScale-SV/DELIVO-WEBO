@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import "./ProfilePage.css";
 
 const ProfilePage = () => {
@@ -64,7 +65,7 @@ const ProfilePage = () => {
           <button className="primary">Dashboard</button>
 
           {/* FIXED TEXT */}
-          <button className="outline">View Order History</button>
+          <Link to="/profile/history" className="outline">View Order History</Link>
 
           {/* FIXED ENABLE/DISABLE */}
           <button className={hasOrders ? "primary" : "disabled"}>
